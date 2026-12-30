@@ -1,4 +1,4 @@
-# Livable
+# WhereToLiveUK
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Livable is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://wheretoliveuk.com/
+WhereToLiveUK is a free UK property search service from MunHQ that lists homes for sale and to rent alongside a rating for every area (Best, Great, Good or Average) built from public data: police.uk crime, Ofsted schools and nurseries, HM Land Registry sold prices, the Census, Ofcom broadband and Defra air quality. It also offers commute-time search, area comparison, a salary calculator, and guides and articles on where to live. It publishes a remote MCP server for searching areas by liveability grade and homes for sale or to rent; an earlier MCP registry entry listed it under the title Livable.
+
+**Areas:** Company · Real Estate · Property Search · Housing · United Kingdom · Open Data · Neighborhood Ratings · MCP
+
+## WhereToLiveUK on APIs.io
+
+Everything profiled for WhereToLiveUK is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/wheretoliveuk-com/](https://apis.io/providers/wheretoliveuk-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [WhereToLiveUK MCP Server](https://apis.io/apis/wheretoliveuk-com/wheretoliveuk-mcp-server/) — Remote MCP server (Streamable HTTP, POST) that searches UK areas by liveability grade and homes for sale or to rent. Per the provider's llms.txt an AI…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [WhereToLiveUK Authentication](https://apis.io/security/wheretoliveuk-com/wheretoliveuk-com-authentication/)
+- [WhereToLiveUK Domain Security](https://apis.io/security/wheretoliveuk-com/wheretoliveuk-com-domain-security/)
+- [WhereToLiveUK Vulnerability Disclosure](https://apis.io/security/wheretoliveuk-com/wheretoliveuk-com-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [WhereToLiveUK Scopes](https://apis.io/scopes/wheretoliveuk-com/wheretoliveuk-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [WhereToLiveUK Plans Pricing](https://apis.io/plans/wheretoliveuk-com/wheretoliveuk-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [WhereToLiveUK Rate Limits](https://apis.io/rate-limits/wheretoliveuk-com/wheretoliveuk-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://wheretoliveuk.com/)
+- [Documentation](https://wheretoliveuk.com/guides)
+- [Support](https://wheretoliveuk.com/help)
+- [Blog](https://wheretoliveuk.com/articles)
+- [Security](https://wheretoliveuk.com/privacy)
+- [Terms of service](https://wheretoliveuk.com/terms)
+- [Privacy policy](https://wheretoliveuk.com/privacy)
+- [GitHub](https://github.com/munhq)
+
+## API Evangelist rating
+
+**Kin Score 28.3** — thin · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 32.3 |
+
+**Agent readiness 24.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bound |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 40.2** — Government & Public Sector
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/wheretoliveuk-com/](https://apis.io/providers/wheretoliveuk-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for WhereToLiveUK: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/wheretoliveuk-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
